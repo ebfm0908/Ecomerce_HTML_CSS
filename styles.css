@@ -1,0 +1,45 @@
+/* representa tudo  */
+/* reset padrão do css */
+*{
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+    }
+
+    main{
+
+    background-color: #c8c8c8;
+    }
+
+header{
+    background-color: #1f2A44;
+    display: flex;
+    /* Para alinhar horizontalmetne */
+    justify-content: space-around;
+    align-items: center;
+    padding: 25px;
+    color: white;
+}
+button{
+    background-color:#044fff00;
+    color: white;
+    /* Para arredondar a borda */
+    border-radius: 3px;
+    padding: 5px;
+    margin: 10px;
+    
+}
+button:hover{
+    color: #1f2A44;
+    background-color: white;
+    transition: ease 0.50s;
+}
+
+.card img{
+width: 250px;
+}
+
+.card{
+    
+}
+
